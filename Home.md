@@ -1,1 +1,1 @@
-Welcome to the compuglobalhypermeganet wiki!
+Bienvenido a la wiki de la empresa CompuGlobalHyperMegaNet
